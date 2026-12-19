@@ -28,7 +28,7 @@ WHAT I'M WORKING ON
 
 A LITTLE MORE ABOUT ME
 
-🏆 National Informatics Olympiad participant
+🏆 Bronze at National Informatics Technology and Computers Olympiad
 
 🎓 Passionate about programming and technology
 
