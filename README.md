@@ -1,7 +1,9 @@
 Hey, I'm Maria! 👋
 
 💻 Informatics student from Romania
+
 🚀 Interested in software development, web technologies and problem-solving.
+
 🎵 Also a musician, because apparently one hobby wasn't enough.
 
 TECH STACK
